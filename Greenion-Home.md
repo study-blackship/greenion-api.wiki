@@ -19,6 +19,7 @@ Welcome to the greenion-api wiki!
 ## Index
 
 ### Design
+- [[Domain Design]]
 - [[Database Design]]
 - [[API Document]]
 
