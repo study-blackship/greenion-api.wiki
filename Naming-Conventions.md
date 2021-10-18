@@ -2,12 +2,10 @@
 
 ## Issue Convention
 
-`[FE|BE] {요구사항 제목 or 구현할 기능의 제목}`
+`{요구사항 제목 or 구현할 기능의 제목}`
 
 ### Examples
-- Frontend Issue : `[FE] Main UI 구현`
-- Backend Issue : `[BE] User에 대한 CRUD 구현`
-- Common Issue : `[FE,BE] 공통 내용`
+- Issue : `유저 로그인 가능 구현`
 
 ## Branch Convention
 
